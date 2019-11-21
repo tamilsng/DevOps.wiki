@@ -13,19 +13,19 @@ Use Amazon Linux
 
 Installation Script
 
-#!/bin/bash
-yum install java-1.8.0-openjdk -y
-cd /opt
-wget https://sonatype-download.global.ssl.fastly.net/nexus/3/nexus-3.0.2-02-unix.tar.gz
-tar -zxvf  nexus-3.0.2-02-unix.tar.gz
-mv /opt/nexus-3.0.2-02 /opt/nexus
-sudo adduser nexus
-echo 'nexus   ALL=(ALL)       NOPASSWD: ALL' >> /etc/sudoers
-chown -R nexus:nexus /opt/nexus
-echo 'run_as_user="nexus"' > /opt/nexus/bin/nexus.rc
-ln -s /opt/nexus/bin/nexus /etc/init.d/nexus
-su - nexus
-service nexus start
+1. #!/bin/bash
+1. yum install java-1.8.0-openjdk -y
+1. cd /opt
+1. wget https://sonatype-download.global.ssl.fastly.net/nexus/3/nexus-3.0.2-02-unix.tar.gz
+1. tar -zxvf  nexus-3.0.2-02-unix.tar.gz
+1. mv /opt/nexus-3.0.2-02 /opt/nexus
+1. sudo adduser nexus
+1. echo 'nexus   ALL=(ALL)       NOPASSWD: ALL' >> /etc/sudoers
+1. chown -R nexus:nexus /opt/nexus
+1. echo 'run_as_user="nexus"' > /opt/nexus/bin/nexus.rc
+1. ln -s /opt/nexus/bin/nexus /etc/init.d/nexus
+1. su - nexus
+1. service nexus start
 
 
 ------------------------------------------------------------------
