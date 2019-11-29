@@ -6,12 +6,19 @@
 
 
 yum install mysql wget unzip java-1.8.0-openjdk -y
+
 cd /opt
+
 wget https://binaries.sonarsource.com/Distribution/sonarqube/sonarqube-6.0.zip
+
 unzip sonarqube-6.0.zip
+
 mv /opt/sonarqube-6.0 /opt/sonar
+
 vi /opt/sonar/conf/sonar.properties
-cd sonarqube/bin/linux-x86-64/
+
+cd sonarqube/bin/linux-x86-64
+
 ./sonar.sh start
 
 ---------------------------------------------------------------------------------------------------
