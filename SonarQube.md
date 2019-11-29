@@ -26,10 +26,15 @@ cd sonarqube/bin/linux-x86-64
 **Edit sonar properties file to uncomment and provide required information for below properties.**
 
 File Name: /opt/sonar/conf/sonar.properties
+
 sonar.jdbc.username=sonar
+
 sonar.jdbc.password=sonar
-sonar.jdbc.url=jdbc:mysql://<RDS_DATABAE_ENDPOINT>:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance&useSSL=false
+
+sonar.jdbc.url=jdbc:mysql://<RDS_DATABAE_ENDPOINT>:3306/sonaruseUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance&useSSL=false
+
 sonar.web.host=0.0.0.0
+
 sonar.web.context=/sonar
 
 ---------------------------------------------------------------------------------------------------
