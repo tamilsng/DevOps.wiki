@@ -3,7 +3,14 @@
 **sonarqube 6**
 
 ***
+**Reference**
+https://github.com/ValaxyTech/DevOpsDemos/blob/master/SonarQube/SonarQube_Installation.MD
+https://www.youtube.com/watch?v=zRQrcAi9UdU
+https://github.com/ValaxyTech/DevOpsDemos/blob/master/SonarQube/Sonar_Integration_with_Jenkins.MD
+https://www.youtube.com/watch?v=k-3krTRuAFA
 
+new version 6.7
+https://www.youtube.com/watch?v=wxYRZ3K7Jr0
 
 yum install mysql wget unzip java-1.8.0-openjdk -y
 
