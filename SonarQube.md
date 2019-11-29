@@ -6,8 +6,6 @@
 **Reference**
 https://github.com/ValaxyTech/DevOpsDemos/blob/master/SonarQube/SonarQube_Installation.MD
 https://www.youtube.com/watch?v=zRQrcAi9UdU
-https://github.com/ValaxyTech/DevOpsDemos/blob/master/SonarQube/Sonar_Integration_with_Jenkins.MD
-https://www.youtube.com/watch?v=k-3krTRuAFA
 
 new version 6.7
 https://www.youtube.com/watch?v=wxYRZ3K7Jr0
@@ -84,3 +82,25 @@ FLUSH PRIVILEGES;
 QUIT
 
 ------------------------------------------------------------------------------------------------------
+
+**Sonar Scanner Installation**
+
+Installed on jenkins Machine
+
+https://github.com/ValaxyTech/DevOpsDemos/blob/master/SonarQube/Sonar_Integration_with_Jenkins.MD
+https://www.youtube.com/watch?v=k-3krTRuAFA
+
+**Steps :**
+
+cd /opt/
+
+wget https://binaries.sonarsource.com/Distribution/sonar-scanner-cli/sonar-scanner-cli-3.2.0.1227-linux.zip
+
+unzip sonar-scanner-cli-3.2.0.1227-linux.zip 
+
+mv sonar-scanner-3.2.0.1227-linux /opt/sonar_scanner
+
+vi /opt/sonar_scanner/conf/sonar-scanner.properties
+
+#----- Default SonarQube server
+sonar.host.url=http://34.70.171.104:9000
